@@ -72,20 +72,9 @@ Kubernetes cluster on bare metal is a good choice. challenges of bare-metal are,
 
 28. vi /tmp/metallb.yaml
 
-**copy the below contents on metallb.yaml, save and exit **
+**copy the  contents on metallb.yaml attached below , save and exit **
 
-apiVersion: v1
-kind: ConfigMap
-metadata:
-  namespace: metallb-system
-  name: config
-data:
-  config:
-    address-pools:
-    - name: default
-      protocol: layer2
-      addresses:
-      - 192.168.1.120-192.168.1.175
+[metallb.yaml](https://github.com/kubernetesway/kubernetes/blob/main/metallb.yaml)
 
 29. kubectl create -f /tmp/metallb.yaml
 
