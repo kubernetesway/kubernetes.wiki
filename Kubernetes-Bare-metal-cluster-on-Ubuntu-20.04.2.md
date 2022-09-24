@@ -72,7 +72,7 @@ Kubernetes cluster on bare metal is a good choice. challenges of bare-metal are,
 
 28. vi /tmp/metallb.yaml
 
-**copy the  contents on metallb.yaml attached below , save and exit **
+**copy the contents of metallb.yaml that is  attached below , save and exit **
 
 [metallb.yaml](https://github.com/kubernetesway/kubernetes/blob/main/metallb.yaml)
 
