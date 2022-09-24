@@ -73,13 +73,14 @@ Kubernetes cluster on bare metal is a good choice. challenges of bare-metal are,
 28. vi /tmp/metallb.yaml
 
 **copy the below contents on metallb.yaml, save and exit **
+
 apiVersion: v1
 kind: ConfigMap
 metadata:
   namespace: metallb-system
   name: config
 data:
-  config: |
+  config:
     address-pools:
     - name: default
       protocol: layer2
@@ -90,7 +91,7 @@ data:
 
 30. kubectl -n metallb-system get all
 
-=== Deploying a sample Nginx web application
+**Deploying a sample Nginx web application**
 
 30. kubectl create deploy nginx --image nginx
 
