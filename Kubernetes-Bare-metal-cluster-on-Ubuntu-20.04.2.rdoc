@@ -3,7 +3,7 @@
 
 Kubernetes cluster on bare metal is a good choice. challenges of bare-metal are,  we will not get cloud-native features live load balancer and cloud-native storage, etc.. in order to achieve those we need to depend on other solutions like mettallb service for the load balancer. Even though an on-premise cluster is a good choice and we can achieve this by following below mentioned few steps. Good luck
 
-We are going to configure Kubernetes on Ubuntu 22.04.2.
+We are going to configure Kubernetes on Ubuntu 22.04.2
 
 === apply the below steps up to step 10 on both master and worker nodes
 
