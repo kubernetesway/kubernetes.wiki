@@ -28,11 +28,11 @@ Kubernetes cluster on bare metal is a good choice. challenges of bare-metal are,
 
 **Below step apply only on Master node**
 
-11. sudo hostnamectl set-hostname kmaster
+11. sudo hostnamectl set-hostname controlplane
 
 **Below step apply only on Worker node**
 
-12. sudo hostnamectl set-hostname kworker
+12. sudo hostnamectl set-hostname node01
 
 **Below step apply only on Master node**
 
