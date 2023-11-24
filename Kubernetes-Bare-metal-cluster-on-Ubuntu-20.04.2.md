@@ -18,7 +18,7 @@ Kubernetes cluster on bare metal is a good choice. challenges of bare-metal are,
 
 6. sudo apt-add-repository "deb http://apt.kubernetes.io/ kubernetes-xenial main"
 
-7. sudo apt-get install kubeadm kubelet kubectl
+7. sudo apt-get install kubeadm=1.26.0-00 kubelet=1.26.0-00 kubectl=1.26.0-00 
 
 8. sudo apt-mark hold kubeadm kubelet kubectl
 
